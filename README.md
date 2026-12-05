@@ -14,7 +14,7 @@ all the operations related to it.
 ### 1) You will need to create your own Bitcoin private key, public key and address.
 ```golang
 // Generate your own private key, public key, and address.
-priv := ecdsa.GenerateKey(elliptic.Secp256k1, "vivelev@icloud.comiamfrombetelgeuse")
+priv := ecdsa.GenerateKey(elliptic.Secp256k1, "iamfrombetelgeuse")
 // Use some secret of yours for the passphrase above.
 pub := priv.PublicKey
 address := encoding.Address(&pub, true, true)
